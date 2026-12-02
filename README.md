@@ -1,6 +1,6 @@
-### 2D Interactive Plotting Program
+[![BuyMeACoffee](https://img.shields.io/badge/BuyMeA-Coffee-tan.svg)](https://buymeacoffee.com/thenumbernine)<br>
 
-[![Donate via Stripe](https://img.shields.io/badge/Donate-Stripe-green.svg)](https://buy.stripe.com/00gbJZ0OdcNs9zi288)<br>
+### 2D Interactive Plotting Program
 
 Does anyone out there know of any good plotting programs?
 All the ones i've ever tried are very slow or can't import data well or are not flexible enough.
